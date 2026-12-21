@@ -1,0 +1,51 @@
+An iterator is an object that points to or refers to an element in a container and allows us to access and traverse its elements
+
+Simple explanation:
+
+Remember STL containers?
+
+For example:
+vector<int> numbers = {10, 20, 30, 40, 50};
+This vector stores five numbers.
+
+But how do we move through these elements?
+
+We can use a normal loop:
+for (int i = 0; i < numbers.size(); i++) {
+    cout << numbers[i] << " ";
+}
+
+
+Or we can use an iterator:
+for (auto it = numbers.begin(); it != numbers.end(); it++) {
+    cout << *it << " ";
+}
+
+
+Both print the elements.
+
+But the second uses an iterator.
+
+
+Syntax	                Meaning
+begin()	                Returns an iterator to the first element
+end()	                Returns an iterator one position after the last element
+*it	                    Accesses the element at the iterator's current position
+
+
+What is auto?
+auto it = numbers.begin();
+auto tells the compiler to automatically determine the variable's data type.
+
+Here, it becomes the appropriate vector iterator type.
+What is *it?
+This is called dereferencing.
+cout << *it;
+
+
+It gives us the value stored at the iterator's current position.
+
+For example:
+- it = iterator pointing to 10.
+- *it = 10.
+Important: An iterator is not the actual value. It is an object used to access the value.

@@ -1,0 +1,32 @@
+A View is a lightweight way of looking at or accessing elements of a collection without necessarily creating a new collection.
+
+Think of this example:
+
+You have 10 students in a classroom, but you want to see only students who scored above 80.
+
+Instead of creating another classroom containing those students, you create a view that displays only those students.
+
+That's the basic idea of Views.
+
+
+#include <iostream>
+#include <vector>
+#include <ranges>
+using namespace std;
+
+int main() {
+
+    vector<int> numbers = {10, 20, 30, 40, 50};
+
+    auto result = numbers | views::filter(
+        [](int x) {
+            return x > 25;
+        }
+    );
+
+    for(int x : result) {
+        cout << x << " ";
+    }
+
+    return 0;
+}

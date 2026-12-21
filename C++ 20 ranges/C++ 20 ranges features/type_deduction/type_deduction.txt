@@ -1,0 +1,14 @@
+Type Deduction means allowing the compiler to automatically identify the data type of a variable or expression.
+
+Normally, we write:
+int age = 20;
+float marks = 85.5;
+string name = "Rahul";
+
+
+But modern C++ provides features that allow the compiler to determine types automatically.
+
+Your syllabus contains:
+- auto
+- decltype
+- decltype(auto)

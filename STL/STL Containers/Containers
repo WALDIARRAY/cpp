@@ -1,0 +1,16 @@
+Containers are objects that store and organize collections of data.
+
+For example, if you want to store 5 students' marks, you can use a container
+
+Container	            Purpose
+std::array	            Fixed-size array
+std::vector	            Dynamic array
+std::deque	            Double-ended queue
+std::list	            Doubly linked list
+std::forward_list	    Singly linked list
+std::stack	            LIFO data structure
+std::queue	            FIFO data structure
+std::priority_queue	    Highest-priority element first
+std::set	            Unique sorted elements
+std::map	            Sorted key-value pairs
+std::unordered_map	    Hash-based key-value pairs

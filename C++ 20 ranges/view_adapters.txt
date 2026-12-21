@@ -1,0 +1,138 @@
+// View Adaptors are operations that modify how we see or access a range.
+
+// These are particularly important in C+
+
+1.filter() = Selects elements based on a condition
+
+vector<int> v = {1, 2, 3, 4, 5, 6};
+
+auto result = v | views::filter(
+    [](int x) {
+        return x % 2 == 0;
+    }
+);
+
+
+
+2.transform() = Changes each element according to a function
+
+vector<int> v = {1, 2, 3, 4};
+
+auto result = v | views::transform(
+    [](int x) {
+        return x * 2;
+    }
+);
+
+
+
+3.take() = Selects the first specified number of elements.
+vector<int> v = {10, 20, 30, 40, 50};
+
+auto result = v | views::take(3);
+
+
+
+4.drop() = Skips the first specified number of elements.
+vector<int> v = {10, 20, 30, 40, 50};
+
+auto result = v | views::drop(2);
+
+
+
+5.reverse() = Displays elements in reverse order.
+vector<int> v = {10, 20, 30, 40};
+
+auto result = v | views::reverse;
+
+
+
+6.take_while() = Takes elements while a condition remains true.
+vector<int> v = {2, 4, 6, 7, 8, 10};
+
+auto result = v | views::take_while(
+    [](int x) {
+        return x % 2 == 0;
+    }
+);
+
+
+
+7.drop_while() = Skips elements while a condition remains true.
+vector<int> v = {2, 4, 6, 7, 8, 10};
+
+auto result = v | views::drop_while(
+    [](int x) {
+        return x % 2 == 0;
+    }
+);
+
+
+8.iota() = Generates a sequence of numbers.
+auto result = views::iota(1, 6);
+
+for(int x : result) {
+    cout << x << " ";
+}
+
+
+9.join() = Combines nested ranges into one sequence.
+vector<vector<int>> v = {
+    {1, 2},
+    {3, 4},
+    {5, 6}
+};
+
+auto result = v | views::join;
+
+for(int x : result) {
+    cout << x << " ";
+}
+
+
+10.split() = Splits a range using a specified separator.
+
+#include <iostream>
+#include <string>
+#include <ranges>
+using namespace std;
+
+int main() {
+
+    string text = "Hello World C++";
+
+    for(auto word : views::split(text, ' ')) {
+        for(char c : word) {
+            cout << c;
+        }
+        cout << "\n";
+    }
+
+    return 0;
+}
+
+
+11.elements() = Selects a particular element from a collection of tuples or pairs.
+
+For example, selecting only the first element of pairs:
+#include <iostream>
+#include <vector>
+#include <ranges>
+using namespace std;
+
+int main() {
+
+    vector<pair<int, string>> students = {
+        {1, "Ram"},
+        {2, "Shyam"},
+        {3, "Aman"}
+    };
+
+    auto result = students | views::elements<0>;
+
+    for(auto x : result) {
+        cout << x << " ";
+    }
+
+    return 0;
+}

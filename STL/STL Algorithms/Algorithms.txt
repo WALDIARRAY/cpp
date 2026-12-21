@@ -1,0 +1,23 @@
+STL algorithms are predefined functions provided by the C++ Standard Template Library that perform operations such as 
+sorting, searching, counting, modifying, and processing elements of containers
+
+Simple explanation:
+
+Suppose you have:
+vector<int> numbers = {50, 10, 40, 20, 30};
+
+You want to sort these numbers.
+
+
+Without STL, you'd write a sorting algorithm yourself.
+
+With STL, you can simply write:
+sort(numbers.begin(), numbers.end());
+
+- sort() = Algorithm that sorts elements.
+- numbers.begin() = Iterator pointing to first element.
+- numbers.end() = Iterator pointing just after the last element.
+
+Output:
+10 20 30 40 50
+That's the purpose of STL algorithms: they save time and avoid rewriting common operations.

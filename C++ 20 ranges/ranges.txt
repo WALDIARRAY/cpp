@@ -1,0 +1,37 @@
+What are C++20 Ranges?
+C++20 Ranges is a feature introduced in C++20 that makes working with collections of data easier.
+
+Before C++20, we generally used iterators with STL algorithms.
+
+Traditional STL:
+sort(v.begin(), v.end());
+
+
+C++20 Ranges:
+ranges::sort(v);
+
+
+The second version is simpler because we don't need to manually specify the beginning and ending iterators.
+
+A Range is basically a collection or sequence of elements that we can iterate over.
+
+Examples:
+- Arrays
+- Vectors
+- Lists
+- Strings
+- Other iterable collections
+Remember: Ranges work with STL containers and algorithms, making operations easier and more readable.+
+
+
+Ranges Algorithms
+Ranges provides versions of traditional STL algorithms.
+
+Some examples:
+Traditional STL	C++20 Ranges
+sort()	ranges::sort()
+find()	ranges::find()
+count()	ranges::count()
+reverse()	ranges::reverse()
+copy()	ranges::copy()
+for_each()	ranges::for_each()

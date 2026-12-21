@@ -1,0 +1,30 @@
+SOLID is a set of five object-oriented design principles that help developers write clean, maintainable, reusable, and flexible code
+
+SOLID stands for:
+S = Single Responsibility Principle
+
+One class should have one main responsibility
+
+
+
+O = Open/Closed Principle
+
+Open for extension, closed for modification
+
+
+
+L = Liskov Substitution Principle
+
+Child objects should be usable wherever parent objects are expected
+
+
+
+I = Interface Segregation Principle
+
+Don't force a class to implement functions it doesn't need
+
+
+
+D = Dependency Inversion Principle
+
+Depend on abstractions rather than concrete implementations

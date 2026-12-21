@@ -1,0 +1,10 @@
+Your syllabus contains three keywords:
+1. constexpr
+2. consteval
+3. constinit
+First, understand two terms:
+- Compile time: When the compiler translates your program.
+- Runtime: When your program actually executes.
+Normally, calculations happen during runtime.
+
+But C++ allows certain calculations and initializations to happen during compilation.
